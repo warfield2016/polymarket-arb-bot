@@ -53,7 +53,7 @@ pip install pytest && pytest
 
 ## Limits
 
-- **Not shown to be profitable.** The first live-data paper window opened two trades with estimated edges of 4-6%, and both lost. Two trades prove nothing either way, but a large edge that persists for minutes more likely means the model disagrees with the market than that money is being left on the table.
+- **Not shown to be profitable.** In a 33-minute paper run on live data, the bot made four trades and lost all four. That is too few to judge, but a large edge that persists for minutes more likely means the model disagrees with the market than that money is being left on the table.
 - **Settlement source differs.** These markets settle on a Chainlink price stream. The bot estimates with Binance, so paper results near the strike can differ from the official outcome.
 - **Paper fills are simplified.** They assume your full size fills near the best ask.
 - **Live mode is experimental.** `--live` sends real orders through `py-clob-client` and has not been validated with real funds.
