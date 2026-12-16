@@ -1,5 +1,7 @@
 # Polymarket Up/Down Arbitrage Bot
 
+[![CI](https://github.com/warfield2016/polymarket-arb-bot/actions/workflows/ci.yml/badge.svg)](https://github.com/warfield2016/polymarket-arb-bot/actions/workflows/ci.yml)
+
 Compares Polymarket's 15-minute BTC and ETH "Up or Down" markets with live Binance prices, and trades when a contract is cheaper than its estimated fair value.
 
 Runs in paper mode by default. No wallet or API key is needed to try it.
